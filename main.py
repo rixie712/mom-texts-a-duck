@@ -1,4 +1,4 @@
-"""Mom learning to text entry, first draft after team review.
+"""Mom learning to text entry, revised after team review.
 
 Gemini's all-caps search-engine mom was funny but noisy, so the
 line kept the caps and the autocorrect, and let one aunt become
